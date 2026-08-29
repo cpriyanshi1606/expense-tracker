@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="Expense tracker.css">
+</head>
+<body>
+<div class="container">
+  <h1>Expense Tracker</h1>
+
+  <!-- Summary Cards -->
+  <div class="summary">
+    <div class="card income">
+      <p>Income</p>
+      <h2 id="incomeAmount">₹0</h2>
+    </div>
+    <div class="card expense">
+      <p>Expense</p>
+      <h2 id="expenseAmount">₹0</h2>
+    </div>
+    <div class="card balance">
+      <p>Balance</p>
+      <h2 id="balanceAmount">₹0</h2>
+    </div>
+  </div>
+
+  <!-- Input Box -->
+  <div class="input-box">
+    <input type="text" id="title" placeholder="Description">
+    <input type="number" id="amount" placeholder="Amount">
+    <select id="type">
+      <option value="expense">Expense</option>
+      <option value="income">Income</option>
+    </select>
+    <select id="category">
+      <option value="Food">Food</option>
+      <option value="College">College</option>
+      <option value="Travel">Travel</option>
+      <option value="Shopping">Shopping</option>
+      <option value="Salary">Salary</option>
+    </select>
+    <input type="date" id="date">
+    <button id="addBtn">Add</button>
+  </div>
+
+  <!-- Filter -->
+  <div class="filter-box">
+    <select id="filter">
+      <option value="all">All</option>
+      <option value="income">Income Only</option>
+      <option value="expense">Expense Only</option>
+      <option value="Food">Food</option>
+      <option value="College">College</option>
+    </select>
+  </div>
+
+  <!-- List -->
+  <div id="list"></div>
+</div>
+<script src="script1.js"></script>
+</body>
+</html>
